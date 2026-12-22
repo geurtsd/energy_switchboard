@@ -1,0 +1,11 @@
+[tool.ruff]
+target-version = "py314"
+line-length = 100
+
+[tool.ruff.lint]
+# E/F: errors, I: import order, N: naming, UP: modern syntax, B: likely bugs, SIM: simplifications
+select = ["E", "F", "I", "N", "UP", "B", "SIM"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

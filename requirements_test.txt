@@ -1,0 +1,5 @@
+# Test tools for the pure-logic tests (no Home Assistant needed).
+# Home Assistant integration tests are added once pytest-homeassistant-custom-component
+# supports the mandated minimum Home Assistant version (see docs/testing.md).
+pytest==9.2.0
+awesomeversion==25.8.0
