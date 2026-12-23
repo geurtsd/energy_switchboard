@@ -10,7 +10,7 @@ Thank you for helping. Please read this first.
 ## Workflow
 1. Open an issue describing the change.
 2. Fork, branch, and make the change with tests.
-3. Run `ruff check .`, `ruff format .` and `pytest` before pushing (see `docs/testing.md`).
+3. Run `ruff check .`, `ruff format .` `pytest` and `npm test` before pushing (see `docs/testing.md`).
 4. Update `CHANGELOG.md` under `[Unreleased]`.
 5. Open a pull request. The validation workflow must pass.
 

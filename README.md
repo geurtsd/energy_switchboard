@@ -1,8 +1,6 @@
 # Energy Switchboard
 
-Describe your installation as a power graph; Home Assistant balances solar, battery, grid, island mode, loads and EV charging.
-
-Energy Switchboard lets you describe your installation as segments, sources, switches and consumers, using your own Home Assistant entities. It works out what is powered and where surplus exists, and it can prioritise loads, protect your monthly peak under the Belgian capacity tariff, and plan charging toward a target by a deadline. Safety comes first: it never replaces breakers, interlocks or certified transfer switches.
+Topology-driven energy management for Home Assistant. You describe your installation as segments, sources, switches and consumers. Energy Switchboard works out what is powered, how much surplus exists and what to switch, using your own entities.
 
 > **Status:** pre-release skeleton. Nothing is controlled yet.
 >
@@ -26,6 +24,7 @@ Planned: topology and entity bindings are set up in the UI (config flow and opti
 - Fast loop: reads a snapshot, selects a mode, proposes actions, clamps them to declared ratings, actuates devices set to `control`.
 - Slow loop: forecasts, tariff plan, storage strategy and charge goals, written as a plan with a validity window.
 - Tariff plans are pluggable. The first plan is the Belgian capacity (peak) tariff.
+- Diagram card: draws your installation as segments, sources, switches and consumers, with animated power flow. See `docs/card.md`.
 
 ## Support the project
 Energy Switchboard is free and open source. If it saves you money or time, you can support its development:

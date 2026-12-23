@@ -1,0 +1,10 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Energy Switchboard",
+        "description": "Set up Energy Switchboard. You describe your installation (segments, sources, switches and consumers) after this step."
+      }
+    }
+  }
+}

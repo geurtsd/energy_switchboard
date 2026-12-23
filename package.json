@@ -1,0 +1,9 @@
+{
+  "name": "energy-switchboard-card-tests",
+  "private": true,
+  "type": "module",
+  "description": "Runs the card's pure-logic tests with Node's built-in test runner. No dependencies.",
+  "scripts": {
+    "test": "node --test \"tests/js/*.test.js\""
+  }
+}
